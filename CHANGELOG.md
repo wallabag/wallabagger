@@ -1,5 +1,20 @@
 # Changelog
 
+## New in 1.25.3
+
+- Fix edit title translated title
+- Fix popin translations
+- Translation updated
+- Technical chores
+
+## New in 1.25.2
+
+- Technical chores
+
+## New in 1.25.1
+
+- Technical chores
+
 ## New in 1.25.0
 
 - Help links added to the options page
