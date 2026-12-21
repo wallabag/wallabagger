@@ -1,1 +1,299 @@
-{}
+{
+    "Add_site": {
+        "message": "Lägg till webbplats"
+    },
+    "Agreed": {
+        "message": "Godkänt"
+    },
+    "All_entries": {
+        "message": "Alla poster"
+    },
+    "Allow_Space_in_tags_this_disables_Space_as_send_tags_key_use_Enter_key_instead": {
+        "message": "Tillåt blanksteg i taggar (då skickar blanksteg inte taggar längre, använd returtangenten i stället)"
+    },
+    "Archive": {
+        "message": "Arkivera"
+    },
+    "Article_s_link": {
+        "message": "Artikelns länk"
+    },
+    "Article_s_title": {
+        "message": "Artikelns titel"
+    },
+    "Auto_add_single_tag": {
+        "message": "Lägg automatiskt till en enda tagg"
+    },
+    "Be_careful_You_re_not_using_a_secure_protocol_If_you_re_connected_to_a_public_network_eg_hotel_coffee_shop_train_station_a_malicious_person_could_use_this_feature_to_know_every_page_you_re_looking_at": {
+        "message": "Var försiktig! Du använder inget säkert protokoll. Om du är ansluten till ett offentligt nätverk (t.ex. på ett hotell, kafé eller en tågstation) kan en illvillig person använda den här funktionen för att få reda på vilka sidor du besöker."
+    },
+    "Cancel": {
+        "message": "Avbryt"
+    },
+    "Check_URL": {
+        "message": "Kontrollera URL"
+    },
+    "Checklist": {
+        "message": "Checklista"
+    },
+    "Client_ID": {
+        "message": "Klient-ID"
+    },
+    "Client_secret": {
+        "message": "Klienthemlighet"
+    },
+    "day_many": {
+        "message": "dagar"
+    },
+    "day_one": {
+        "message": "dag"
+    },
+    "Delete_this_article": {
+        "message": "Ta bort den här artikeln"
+    },
+    "Denied": {
+        "message": "Nekad"
+    },
+    "Do_you_need_help": {
+        "message": "Behöver du hjälp?"
+    },
+    "Do_you_want_to_remove_this_article_permanently_from_wallabag": {
+        "message": "Vill du ta bort den här artikeln permanent från wallabag?"
+    },
+    "Documentation": {
+        "message": "Dokumentation"
+    },
+    "Domain_added_fail": {
+        "message": "Domänen lades inte till: "
+    },
+    "Domain_added_success": {
+        "message": "Domänen lades till: "
+    },
+    "Download_file": {
+        "message": "Hämta fil"
+    },
+    "Edit_the_Wallabag_title_of_this_article": {
+        "message": "Redigera artikelns titel i wallabag"
+    },
+    "Enable_this_only_if_developers_told_you_to": {
+        "message": "Aktivera detta bara om utvecklarna har bett dig göra det"
+    },
+    "Enter_your_tags_here": {
+        "message": "Ange dina taggar här"
+    },
+    "Error_empty_data": {
+        "message": "Fel: tomma data!"
+    },
+    "Expired": {
+        "message": "Utgången"
+    },
+    "Extension_description": {
+        "message": "Spara valfri sidas URL och innehåll på en Wallabag v2-server för senare läsning, med redigerbara metadata."
+    },
+    "Fetch_from_the_browser": {
+        "message": "Hämtning av innehåll från webbläsaren"
+    },
+    "First_you_need_to_create_a_new_client_Then_you_need_to_try_again": {
+        "message": "Först måste du skapa <a href=\"%URL%\" target=\"_blank\">en ny klient</a>. Försök sedan igen."
+    },
+    "Get_token": {
+        "message": "Hämta token"
+    },
+    "Go_to_this_article_page": {
+        "message": "Gå till den här artikelns sida"
+    },
+    "Go_to_Wallabag_s_article_page": {
+        "message": "Gå till artikelns sida i wallabag"
+    },
+    "Granted": {
+        "message": "Beviljad"
+    },
+    "hour_many": {
+        "message": "timmar"
+    },
+    "hour_one": {
+        "message": "timme"
+    },
+    "Indicate_if_page_already_saved_into_wallabag_the_wallabagger_icon_is_green": {
+        "message": "Visa om sidan redan är sparad (wallabagger-ikonen är grön)"
+    },
+    "Indicate_if_page_already_saved_this_sends_URL_of_each_tab_to_wallabag_use_HTTPS_protocol_for_better_security": {
+        "message": "Visa om sidan redan är sparad (detta skickar varje fliks URL till wallabag, använd HTTPS för bättre säkerhet!)"
+    },
+    "Load_from_file": {
+        "message": "Läs in från fil"
+    },
+    "Loading_wallabag_API": {
+        "message": "Läser in wallabags API…"
+    },
+    "minute_many": {
+        "message": "minuter"
+    },
+    "minute_one": {
+        "message": "minut"
+    },
+    "No_leave_it": {
+        "message": "Nej, behåll den"
+    },
+    "Not_checked": {
+        "message": "Inte kontrollerad"
+    },
+    "Not_granted": {
+        "message": "Inte beviljad"
+    },
+    "Ok": {
+        "message": "OK"
+    },
+    "Ok_I_understand": {
+        "message": "OK, jag förstår"
+    },
+    "Options": {
+        "message": "Alternativ"
+    },
+    "Options_not_defined": {
+        "message": "Wallabagger är inte konfigurerat"
+    },
+    "Or_you_can_click_here_to_fill_in_the_credentials_manually": {
+        "message": "Du kan också klicka här för att fylla i inloggningsuppgifterna manuellt"
+    },
+    "Others": {
+        "message": "Övrigt"
+    },
+    "Pick_a_client": {
+        "message": "Välj en klient"
+    },
+    "Remove_site": {
+        "message": "Ta bort webbplats"
+    },
+    "Remove_this_article_from_Wallabag": {
+        "message": "Ta bort den här artikeln från wallabag"
+    },
+    "Reset_parameters": {
+        "message": "Återställ parametrar"
+    },
+    "Save": {
+        "message": "Spara"
+    },
+    "Save_Error": {
+        "message": "Ett fel uppstod när artikeln skulle sparas"
+    },
+    "Save_to_file": {
+        "message": "Spara till fil"
+    },
+    "Saving_tags": {
+        "message": "Sparar taggar…"
+    },
+    "Saving_the_page_to_wallabag": {
+        "message": "Sparar sidan i wallabag…"
+    },
+    "Saving_the_page_to_wallabag_from_the_browser": {
+        "message": "Sparar sidans innehåll från webbläsaren till wallabag…"
+    },
+    "Service_pages_can_t_be_stored": {
+        "message": "Tjänstesidor kan inte sparas"
+    },
+    "Set_this_article_as_archived_into_Wallabag": {
+        "message": "Markera den här artikeln som arkiverad i wallabag"
+    },
+    "Set_this_article_as_starred_into_Wallabag": {
+        "message": "Stjärnmarkera den här artikeln i wallabag"
+    },
+    "Settings": {
+        "message": "Inställningar"
+    },
+    "Settings_management": {
+        "message": "Hantera inställningar"
+    },
+    "Sites_locally_always_fetch_explaination": {
+        "message": "Vill du skicka innehållet på alla webbplatser från webbläsaren till wallabag? Markera den här rutan."
+    },
+    "Sites_locally_always_fetch_title": {
+        "message": "Alla webbplatser"
+    },
+    "Sites_locally_fetch_general_explaination": {
+        "message": "Ibland kan wallabag inte komma åt innehållet du försöker spara. Webbplatsen kanske kräver inloggning eller använder JavaScript för att visa innehållet. Med den här funktionen kan du skicka innehållet du ser i webbläsaren, så att wallabag bara behöver spara det du skickar."
+    },
+    "Sites_locally_whitelist_fetch_title": {
+        "message": "Tillåtelselista"
+    },
+    "Sites_locally_whitelist_fetch_explaination": {
+        "message": "Ange adressen till webbplatsen vars webbläsarinnehåll du alltid vill skicka i stället för enbart sidans URL."
+    },
+    "Something_s_wrong": {
+        "message": "Något som inte stämmer?"
+    },
+    "Starred": {
+        "message": "Stjärnmarkerad"
+    },
+    "State": {
+        "message": "Tillstånd"
+    },
+    "Tag_already_exists": {
+        "message": "Taggen finns redan"
+    },
+    "Tags": {
+        "message": "Taggar"
+    },
+    "Tags_found": {
+        "message": "Hittade taggar:"
+    },
+    "Unexpected_translation": {
+        "message": "Oväntad översättning?"
+    },
+    "Unread": {
+        "message": "Oläst"
+    },
+    "Unset_this_article_as_archived_into_Wallabag": {
+        "message": "Avmarkera den här artikeln som arkiverad i wallabag"
+    },
+    "Unset_this_article_as_starred_into_Wallabag": {
+        "message": "Ta bort stjärnmarkeringen från den här artikeln i wallabag"
+    },
+    "Use_HTTPS": {
+        "message": "Använd HTTPS"
+    },
+    "User_login": {
+        "message": "Användarens inloggningsnamn"
+    },
+    "User_password": {
+        "message": "Användarens lösenord"
+    },
+    "Wallabag_API_token": {
+        "message": "API-token för wallabag"
+    },
+    "Wallabag_API_version": {
+        "message": "API-version för wallabag"
+    },
+    "Wallabag_it": {
+        "message": "Spara i wallabag!"
+    },
+    "Wallabag_it_description": {
+        "message": "Spara sidan i wallabag utan att öppna popupfönstret"
+    },
+    "Wallabag_permission_checked": {
+        "message": "Behörighet för wallabag kontrollerad"
+    },
+    "Wallabag_URL": {
+        "message": "URL till wallabag"
+    },
+    "Wallabag_URL_checked": {
+        "message": "URL till wallabag kontrollerad"
+    },
+    "We_need_an_access_to_your_wallabag_instance_to_read_write_and_update_content_Please_test_the_URL_again_and_accept_the_permission_request": {
+        "message": "Vi behöver åtkomst till din wallabag-instans för att läsa, skriva och uppdatera innehåll. Testa URL:en igen och godkänn begäran."
+    },
+    "Yes_delete_it": {
+        "message": "Ja, ta bort den"
+    },
+    "You_can_find_your_credentials_here": {
+        "message": "Du hittar dina inloggningsuppgifter här:"
+    },
+    "Fetch_by_default_when_saving_page": {
+        "message": "Hämta som standard innehåll från webbläsaren när sidan sparas"
+    },
+    "Archive_by_default_when_saving_page": {
+        "message": "Arkivera som standard när sidan sparas"
+    },
+    "You_need_to_be_logged_in_your_wallabag_Then_you_need_to_try_again": {
+        "message": "Du måste vara inloggad på <a href=\"%URL%\" target=\"_blank\">din wallabag</a>. Försök sedan igen."
+    }
+}
